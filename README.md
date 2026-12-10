@@ -55,6 +55,7 @@
  
 - 🚀 **NASA Space Apps Challenge** - Top 3 at the Heilbronn event, waiting on the global results
 - **HackaTUM 2025** - SIXT Innovation Challenge
+- **TechOn Hackathon** - 4th place
 - **TOMFoolery Hackathon**
  
 ---

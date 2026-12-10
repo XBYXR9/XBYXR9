@@ -32,7 +32,6 @@
 | 🦆 **Duckiebot "duck3"** | A small self-driving car with lane following, duck detection and route planning | Python, ROS, Flask |
 | 🦾 **Robot Arm** | 3D-printed arm, plus a browser simulator to test the servos | WebGL, 3D printing |
 | 🎓 **CampusMeet** | A networking app for students | React, TypeScript, Firebase |
-| 🔫 **YXRNite: STRIKE** | A shooter game that runs in your browser | JavaScript |
 | 🧩 **Maze Runner** | 2D game with a skeleton enemy that finds its way to you | Java |
  
 ---
